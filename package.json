@@ -1,11 +1,11 @@
 {
-  "name": "cucumberstudio-mcp",
+  "name": "@iflow-mcp/herosizy-cucumberstudio-mcp",
   "version": "1.1.8",
   "description": "MCP server for Cucumber Studio API integration",
   "main": "build/index.js",
   "type": "module",
   "bin": {
-    "cucumberstudio-mcp": "./build/index.js"
+    "iflow-mcp_herosizy-cucumberstudio-mcp": "./build/index.js"
   },
   "files": [
     "build/**/*",
